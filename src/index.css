@@ -65,6 +65,11 @@ body::before {
   transform: scale(0.97) !important;
 }
 
+/* Smooth physical snap-back for magnetic cursor elements */
+[data-cursor-magnetic] {
+  transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1) !important;
+}
+
 /* Slide in Underline Hover Animation */
 .underline-hover {
   position: relative;

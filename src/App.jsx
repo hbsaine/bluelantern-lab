@@ -17,9 +17,12 @@ export default function App() {
       {/* Premium Magnetic Gelly Cursor */}
       <Cursor 
         isGelly={true} 
-        gellyAnimationAmount={10} 
+        gellyAnimationAmount={6} 
         cursorBackgroundColor="#1a1614" 
         cursorSize={12} 
+        animationDuration={0.6}
+        magneticAnimationDuration={0.4}
+        magneticAnimationAmount={0.15}
       />
 
       {/* Sticky Top Typography Navigation */}
